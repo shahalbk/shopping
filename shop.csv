@@ -1,0 +1,21 @@
+name,price,category,quantity
+Apple,0.99,Fruit,120
+Banana,0.59,Fruit,200
+Milk,2.49,Dairy,80
+Bread,1.99,Bakery,60
+Eggs,3.49,Dairy,150
+Chicken Breast,5.99,Meat,40
+Broccoli,1.29,Vegetable,90
+Tomato,0.89,Vegetable,110
+Orange Juice,3.99,Beverage,70
+Chips,2.49,Snacks,130
+Chocolate,1.49,Snacks,140
+Yogurt,1.19,Dairy,100
+Carrot,0.79,Vegetable,95
+Salmon,9.99,Meat,30
+Rice,2.99,Grains,85
+Pasta,1.49,Grains,75
+Coffee,4.99,Beverage,55
+Tea,3.49,Beverage,65
+Butter,2.79,Dairy,50
+Cheese,3.99,Dairy,60
